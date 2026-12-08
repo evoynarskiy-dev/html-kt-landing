@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS PC — студия сборки кастомных ПК и рабочих станций</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ ШАПКА ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">N</span>
+        <span class="logo-text">NEXUS<em>PC</em></span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#advantages">Преимущества</a>
+        <a href="#catalog">Сборки</a>
+        <a href="#steps">Этапы</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a href="#order" class="btn btn-primary btn-small">Заказать</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ ЭКРАН 1: HERO ============ -->
+    <section class="hero has-deco" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="status-badge"><span class="status-dot"></span> Принимаем заказы</p>
+          <p class="eyebrow">Студия сборки ПК · с 2016 года</p>
+          <h1>Кастомные ПК и рабочие станции под ваши задачи</h1>
+          <p class="hero-offer">
+            Собираем вычислительные машины вручную: от игровых станций до
+            серверов рендеринга. Подбираем комплектующие, тестируем 24 часа
+            и укладываем аккуратный кабель-менеджмент.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#order" class="btn btn-primary">Подобрать сборку</a>
+            <a href="#catalog" class="btn btn-ghost">Смотреть каталог</a>
+          </div>
+
+          <ul class="hero-tags">
+            <li>Подбор под задачи</li>
+            <li>Стресс-тест 24 часа</li>
+            <li>Гарантия 3 года</li>
+          </ul>
+        </div>
+
+        <!-- Декоративная CSS-карточка флагмана -->
+        <aside class="hero-card" aria-label="Флагманская сборка NEXUS Titan">
+          <div class="hero-card-top">
+            <span class="badge">Флагман</span>
+            <span class="hero-card-code">NEXUS&nbsp;TITAN</span>
+          </div>
+
+          <div class="hero-card-screen">
+            <!-- Мини-иллюстрация системного блока (встроенный SVG) -->
+            <svg class="hero-card-art" viewBox="0 0 220 130" fill="none" aria-hidden="true">
+              <rect x="24" y="12" width="62" height="106" rx="9" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="55" cy="45" r="15" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="55" cy="85" r="15" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M55 33v7M55 50v7M43 45h7M60 45h7M55 73v7M55 90v7M43 85h7M60 85h7"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <rect x="104" y="22" width="92" height="46" rx="7" stroke="currentColor" stroke-width="2.5"/>
+              <rect x="116" y="33" width="22" height="22" rx="4" stroke="currentColor" stroke-width="2"/>
+              <path d="M150 36h32M150 46h32M150 56h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <rect x="104" y="80" width="92" height="38" rx="7" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="128" cy="99" r="11" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M128 91v6M128 101v6M121 99h6M129 99h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M154 92h32M154 102h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <ul class="spec-list">
+            <li><span>Процессор</span><b>16 ядер / 32 потока</b></li>
+            <li><span>Видеокарта</span><b>24 GB GDDR6X</b></li>
+            <li><span>Память</span><b>64 GB DDR5</b></li>
+            <li><span>Накопитель</span><b>2 TB NVMe Gen4</b></li>
+          </ul>
+
+          <div class="hero-card-foot">
+            <div>
+              <span class="muted">Сборка под ключ</span>
+              <strong>от 289 000 ₽</strong>
+            </div>
+            <span class="dots"><i></i><i></i><i></i></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ ПОЛОСА-РАЗДЕЛИТЕЛЬ: ФАКТЫ ============ -->
+    <section class="facts" aria-label="Ключевые факты">
+      <div class="container">
+        <div class="facts-grid">
+          <div class="fact"><strong>450+</strong><span>сборок поставлено</span></div>
+          <div class="fact"><strong>24 часа</strong><span>тестов под нагрузкой</span></div>
+          <div class="fact"><strong>3 года</strong><span>гарантии на сборку</span></div>
+          <div class="fact"><strong>доставка</strong><span>по всей России</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ЭКРАН 2: ПОЧЕМУ МЫ ============ -->
+    <section class="section" id="advantages">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Почему мы</p>
+          <h2>Четыре причины доверить сборку нам</h2>
+        </header>
+
+        <div class="grid-4">
+          <article class="card feature">
+            <span class="feature-num">01</span>
+            <h3>Подбор под задачи</h3>
+            <p>Спрашиваем про софт и игры, считаем баланс и не продаём лишние комплектующие.</p>
+          </article>
+
+          <article class="card feature">
+            <span class="feature-num">02</span>
+            <h3>Стресс-тест 24 часа</h3>
+            <p>Гоняем процессор, видеокарту и память под нагрузкой — стабильность без компромиссов.</p>
+          </article>
+
+          <article class="card feature">
+            <span class="feature-num">03</span>
+            <h3>Кабель-менеджмент</h3>
+            <p>Укладываем провода за поддоном. Внутри — чисто, аккуратно и с хорошим продувом.</p>
+          </article>
+
+          <article class="card feature">
+            <span class="feature-num">04</span>
+            <h3>Гарантия 3 года</h3>
+            <p>Своя мастерская и поддержка: обслуживание, апгрейд и диагностика по звонку.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ЭКРАН 3: КАТАЛОГ ============ -->
+    <section class="section section-alt" id="catalog">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Каталог</p>
+          <h2>Готовые конфигурации</h2>
+          <p class="section-sub">Базовые сборки, которые можно доработать под ваш бюджет и задачи.</p>
+        </header>
+
+        <div class="grid-3">
+          <!-- Start -->
+          <article class="card plan">
+            <div class="plan-art-wrap">
+              <!-- Мини-иллюстрация видеокарты -->
+              <svg class="plan-art" viewBox="0 0 220 130" fill="none" aria-hidden="true">
+                <rect x="18" y="30" width="184" height="66" rx="9" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="62" cy="63" r="21" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="62" cy="63" r="7" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M62 42v7M62 77v7M41 63h7M76 63h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M110 50h66M110 63h50M110 76h32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M18 96v12h14M202 96v12h-14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="plan-name">Start</h3>
+            <p class="plan-desc">Для учёбы, работы и игр в Full HD.</p>
+            <p class="plan-price">89 000 ₽</p>
+
+            <ul class="plan-list">
+              <li>Процессор: 6 ядер, 12 потоков</li>
+              <li>Видеокарта: 8 GB</li>
+              <li>Память: 16 GB DDR4</li>
+              <li>Накопитель: 1 TB NVMe</li>
+            </ul>
+
+            <ul class="plan-tags">
+              <li>Full HD</li>
+              <li>Работа</li>
+            </ul>
+
+            <a href="#order" class="btn btn-outline">Выбрать Start</a>
+          </article>
+
+          <!-- Pro (популярная) -->
+          <article class="card plan plan-featured">
+            <span class="plan-badge">Популярная</span>
+            <div class="plan-art-wrap">
+              <!-- Мини-иллюстрация радиатора/кулера -->
+              <svg class="plan-art" viewBox="0 0 220 130" fill="none" aria-hidden="true">
+                <path d="M42 28v74M56 22v86M70 28v74M164 28v74M178 22v86M192 28v74"
+                      stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <rect x="80" y="26" width="60" height="78" rx="9" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="110" cy="65" r="20" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="110" cy="65" r="6" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M110 47v6M110 77v6M92 65h6M122 65h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="plan-name">Pro</h3>
+            <p class="plan-desc">Для стримов, монтажа и игр в 2K.</p>
+            <p class="plan-price">159 000 ₽</p>
+
+            <ul class="plan-list">
+              <li>Процессор: 12 ядер, 24 потока</li>
+              <li>Видеокарта: 16 GB</li>
+              <li>Память: 32 GB DDR5</li>
+              <li>Накопитель: 2 TB NVMe Gen4</li>
+            </ul>
+
+            <ul class="plan-tags">
+              <li>2K</li>
+              <li>Стрим</li>
+              <li>Монтаж</li>
+            </ul>
+
+            <a href="#order" class="btn btn-primary">Выбрать Pro</a>
+          </article>
+
+          <!-- Workstation -->
+          <article class="card plan">
+            <div class="plan-art-wrap">
+              <!-- Мини-иллюстрация двух корпусов -->
+              <svg class="plan-art" viewBox="0 0 220 130" fill="none" aria-hidden="true">
+                <rect x="34" y="16" width="66" height="98" rx="9" stroke="currentColor" stroke-width="2.5"/>
+                <rect x="120" y="16" width="66" height="98" rx="9" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M46 36h42M46 50h42M46 64h26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M132 36h42M132 50h42M132 64h26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="67" cy="86" r="11" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="153" cy="86" r="11" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M67 78v6M67 88v6M59 86h6M68 86h6M153 78v6M153 88v6M145 86h6M154 86h6"
+                      stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="plan-name">Workstation</h3>
+            <p class="plan-desc">Для рендера, 3D и нейросетей.</p>
+            <p class="plan-price">289 000 ₽</p>
+
+            <ul class="plan-list">
+              <li>Процессор: 24 ядра, 48 потоков</li>
+              <li>Видеокарта: 24 GB</li>
+              <li>Память: 64 GB DDR5 ECC</li>
+              <li>Накопитель: 4 TB NVMe Gen4</li>
+            </ul>
+
+            <ul class="plan-tags">
+              <li>3D</li>
+              <li>Рендер</li>
+              <li>AI</li>
+            </ul>
+
+            <a href="#order" class="btn btn-outline">Выбрать Workstation</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ ЭКРАН 4: ЭТАПЫ ============ -->
+    <section class="section" id="steps">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Этапы работы</p>
+          <h2>От заявки до доставки — четыре шага</h2>
+        </header>
+
+        <div class="grid-4">
+          <article class="card step">
+            <span class="step-num">01</span>
+            <h3>Заявка</h3>
+            <p>Оставляете форму или пишете в мессенджер. Уточняем задачи и бюджет.</p>
+          </article>
+
+          <article class="card step">
+            <span class="step-num">02</span>
+            <h3>Конфигурация</h3>
+            <p>Готовим спецификацию с ценами и сроками. Согласуем каждую деталь.</p>
+          </article>
+
+          <article class="card step">
+            <span class="step-num">03</span>
+            <h3>Сборка</h3>
+            <p>Монтируем компоненты, укладываем кабели и держим 24 часа под тестами.</p>
+          </article>
+
+          <article class="card step">
+            <span class="step-num">04</span>
+            <h3>Доставка</h3>
+            <p>Упаковываем в жёсткий кейс, доставляем и помогаем с первым запуском.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ЭКРАН 5: ОТЗЫВЫ + FAQ ============ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Отзывы</p>
+          <h2>Что говорят клиенты</h2>
+        </header>
+
+        <div class="grid-3 reviews">
+          <figure class="card review">
+            <blockquote>Заказал станцию для монтажа. Собрали за три дня, всё аккуратно, тихо и холодно.</blockquote>
+            <figcaption>
+              <span class="avatar">АК</span>
+              <span class="review-author"><b>Алексей К.</b><em>видеограф</em></span>
+            </figcaption>
+          </figure>
+
+          <figure class="card review">
+            <blockquote>Помогли сбалансировать сборку без лишних трат. Игры в 2K летают на максималках.</blockquote>
+            <figcaption>
+              <span class="avatar">МП</span>
+              <span class="review-author"><b>Мария П.</b><em>стример</em></span>
+            </figcaption>
+          </figure>
+
+          <figure class="card review">
+            <blockquote>Нужен был тихий сервер для экспериментов с нейросетями. Получил ровно то, что просил.</blockquote>
+            <figcaption>
+              <span class="avatar">ДС</span>
+              <span class="review-author"><b>Дмитрий С.</b><em>ML-инженер</em></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <header class="section-head section-head-left">
+          <p class="eyebrow">FAQ</p>
+          <h2>Частые вопросы</h2>
+        </header>
+
+        <div class="faq">
+          <details open>
+            <summary>Сколько занимает сборка ПК?</summary>
+            <p>Обычно 2–4 рабочих дня. Сложные рабочие станции с тестами могут занять до недели.</p>
+          </details>
+
+          <details>
+            <summary>Можно ли привезти свои комплектующие?</summary>
+            <p>Да. Мы соберём и протестируем конфигурацию из ваших деталей, гарантия на работу сохраняется.</p>
+          </details>
+
+          <details>
+            <summary>Есть ли гарантия и обслуживание?</summary>
+            <p>Гарантия 3 года на сборку. Диагностика, апгрейд и чистка — по записи в мастерской.</p>
+          </details>
+
+          <details>
+            <summary>Доставляете ли в другие города?</summary>
+            <p>Да, отправляем транспортными компаниями в жёстком кейсе по всей России.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ ЭКРАН 6: ЗАЯВКА + КОНТАКТЫ ============ -->
+    <section class="section has-deco" id="order">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Заявка</p>
+          <h2>Соберём ПК под ваши задачи</h2>
+        </header>
+
+        <div class="order-layout">
+          <!-- Форма -->
+          <form class="card order-form" action="#" method="post">
+            <div class="field">
+              <label for="name">Ваше имя</label>
+              <input type="text" id="name" name="name" placeholder="Например, Иван" required>
+            </div>
+
+            <div class="field">
+              <label for="contact">Телефон или Telegram</label>
+              <input type="text" id="contact" name="contact" placeholder="+7 999 000-00-00 / @nickname" required>
+            </div>
+
+            <div class="field">
+              <label for="config">Конфигурация</label>
+              <select id="config" name="config">
+                <option value="start">Start — 89 000 ₽</option>
+                <option value="pro" selected>Pro — 159 000 ₽</option>
+                <option value="workstation">Workstation — 289 000 ₽</option>
+                <option value="custom">Своя конфигурация</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="comment">Комментарий</label>
+              <textarea id="comment" name="comment" rows="3" placeholder="Задачи, игры, софт, бюджет"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
+            <p class="form-note">Перезвоним в течение 30 минут в рабочее время.</p>
+          </form>
+
+          <!-- Контакты -->
+          <aside class="card order-contacts" id="contacts">
+            <h3>Контакты студии</h3>
+
+            <ul class="contact-list">
+              <li>
+                <span class="muted">Телефон</span>
+                <b>+7 999 123-45-67</b>
+              </li>
+              <li>
+                <span class="muted">Telegram</span>
+                <b>@nexus_pc</b>
+              </li>
+              <li>
+                <span class="muted">E-mail</span>
+                <b>hello@nexuspc.ru</b>
+              </li>
+              <li>
+                <span class="muted">Адрес</span>
+                <b>Москва, ул. Сборщиков, 12</b>
+              </li>
+            </ul>
+
+            <p class="hours">Пн–Сб, 10:00 — 20:00</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ ФУТЕР ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">N</span>
+        <span class="logo-text">NEXUS<em>PC</em></span>
+      </a>
+
+      <nav class="footer-nav">
+        <a href="#advantages">Преимущества</a>
+        <a href="#catalog">Сборки</a>
+        <a href="#steps">Этапы</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <p class="copyright">© 2026 NEXUS PC. Собираем с любовью к железу.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
